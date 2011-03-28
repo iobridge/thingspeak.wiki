@@ -1,1 +1,1 @@
-Welcome to the thingspeak wiki!
+[ThingSpeak Documentation](http://community.thingspeak.com/documentation/)
